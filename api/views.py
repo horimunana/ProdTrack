@@ -3,6 +3,9 @@ from django.shortcuts import render
 
 # Create your views here.
 
-def home():
-    return HttpResponse("<h1>Hello world</h1>")
+def hello(request):
+    return HttpResponse("<h1>Hello from the hello view!</h1>")
+
+def home(request):
+    return HttpResponse("<h1>Welcome to the home page!</h1>")
  
